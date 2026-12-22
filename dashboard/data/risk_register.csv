@@ -1,0 +1,13 @@
+Risk_ID,Title,CSF_Category,CSF_Function,Owner,Likelihood,Impact,Inherent_Score,Inherent_Rating,Treatment,Residual_Likelihood,Residual_Impact,Residual_Score,Residual_Rating,Status,Target_Date
+R01,Personal information sent to LLM provider without assessment,PR.DS,Protect,Privacy Officer,4,4,16,High,Mitigate,2,3,6,Moderate,Open,2027-03-31
+R02,"LLM provider retains, trains on, or stores data outside Canada",GV.SC,Govern,IT Manager,3,4,12,High,Mitigate,2,3,6,Moderate,Open,2027-03-31
+R03,Prompt injection through attacker-controlled log fields,DE.AE,Detect,SOC Lead,3,4,12,High,Mitigate,2,3,6,Moderate,Open,2027-04-30
+R04,Over-reliance on AI alert summaries,GV.RR,Govern,SOC Lead,3,4,12,High,Mitigate,2,3,6,Moderate,Open,2027-02-28
+R05,Shared and over-privileged administrator accounts,PR.AA,Protect,IT Manager,4,5,20,Critical,Mitigate,2,4,8,Moderate,Open,2027-01-31
+R06,MFA not enforced for all cloud accounts,PR.AA,Protect,IT Manager,4,4,16,High,Mitigate,1,4,4,Low,Open,2027-01-31
+R07,LLM API key stored in plain text,PR.DS,Protect,SOC Lead,3,3,9,Moderate,Mitigate,1,3,3,Low,Open,2027-01-15
+R08,No documented or tested incident response plan,RS.MA,Respond,IT Manager,3,5,15,High,Mitigate,2,4,8,Moderate,Open,2027-03-31
+R09,Single domain controller and untested backups,PR.IR,Protect,IT Manager,3,5,15,High,Mitigate,2,3,6,Moderate,Open,2027-04-30
+R10,Incomplete asset inventory,ID.AM,Identify,IT Manager,3,3,9,Moderate,Mitigate,2,2,4,Low,Open,2027-02-28
+R11,Monitoring coverage and log retention gaps,DE.CM,Detect,SOC Lead,3,3,9,Moderate,Mitigate,2,2,4,Low,Open,2027-03-31
+R12,Shadow AI use by staff,PR.AT,Protect,Privacy Officer,4,3,12,High,Mitigate,2,3,6,Moderate,Open,2027-02-28

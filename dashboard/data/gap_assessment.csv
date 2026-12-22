@@ -1,0 +1,23 @@
+CSF_ID,Function,Category,Current,Target,Gap,Priority,Linked_Risks
+GV.OC,Govern,Organizational Context,1,3,2,Medium,R01
+GV.RM,Govern,Risk Management Strategy,0,3,3,High,R01;R02;R04
+GV.RR,Govern,"Roles, Responsibilities, and Authorities",1,3,2,High,R01;R04
+GV.PO,Govern,Policy,1,3,2,High,R04;R05;R12
+GV.OV,Govern,Oversight,0,2,2,Medium,R04
+GV.SC,Govern,Cybersecurity Supply Chain Risk Management,0,3,3,High,R01;R02
+ID.AM,Identify,Asset Management,1,3,2,Medium,R10
+ID.RA,Identify,Risk Assessment,1,3,2,Medium,R02;R03
+ID.IM,Identify,Improvement,0,2,2,Low,R08
+PR.AA,Protect,"Identity Management, Authentication, and Access Control",2,4,2,High,R05;R06
+PR.AT,Protect,Awareness and Training,1,3,2,Medium,R12
+PR.DS,Protect,Data Security,1,3,2,High,R01;R07
+PR.PS,Protect,Platform Security,2,3,1,Medium,R07
+PR.IR,Protect,Technology Infrastructure Resilience,1,3,2,High,R09
+DE.CM,Detect,Continuous Monitoring,2,4,2,Medium,R10;R11
+DE.AE,Detect,Adverse Event Analysis,2,3,1,High,R03;R04
+RS.MA,Respond,Incident Management,1,3,2,High,R08
+RS.AN,Respond,Incident Analysis,1,3,2,Medium,R08
+RS.CO,Respond,Incident Response Reporting and Communication,0,3,3,High,R01;R08
+RS.MI,Respond,Incident Mitigation,1,3,2,Medium,R07;R08
+RC.RP,Recover,Incident Recovery Plan Execution,0,3,3,High,R09
+RC.CO,Recover,Incident Recovery Communication,0,2,2,Low,R08
