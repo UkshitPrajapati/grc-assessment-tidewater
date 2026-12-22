@@ -80,10 +80,6 @@ Details: [docs/02-methodology.md](docs/02-methodology.md)
 4. **Privacy and security overlap but are not the same.** A secure pipeline (TLS, access control) can still be non-compliant if it collects too much or lacks transparency.
 5. **Write for the reader.** Executives need the heat map and top 5; engineers need the detailed findings. I built both views from one data source.
 
-## Related Projects
-- **IAM Home Lab:** Active Directory + Entra ID (basis for systems S1-S2 and the Access Control Policy)
-- **AI SOC Home Lab:** Wazuh, Grafana, NetAlertX, Python AI alert summaries (basis for systems S3-S6) - in progress
-- **OWASP Juice Shop penetration test report** - in progress
 
 ## References
 - NIST Cybersecurity Framework 2.0 (CSWP 29, 2024): https://www.nist.gov/cyberframework
